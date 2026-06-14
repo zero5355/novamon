@@ -1,0 +1,3 @@
+# NovaMon
+
+Hardware Monitoring Software
